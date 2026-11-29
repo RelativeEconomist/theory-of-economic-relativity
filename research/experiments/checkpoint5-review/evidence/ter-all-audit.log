@@ -1,0 +1,24 @@
+'TER.Flagship1.joint_realization_satisfies_K' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TER.Flagship1.request_bound' does not depend on any axioms
+'TER.Flagship1.stock_conservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TER.Flagship1.persistence_requires_feasible_continuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TER.Flagship1.selection_precedes_realization' does not depend on any axioms
+'TER.Flagship1.selected_from_Fhat' depends on axioms: [propext, Classical.choice]
+'TER.Flagship1.run_allocation_constraints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TER.Flagship1.stock_carries_over' depends on axioms: [propext, Classical.choice]
+'TER.Flagship1.run_stock_conservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TER.Flagship1.deliveries_causal_and_truthful' depends on axioms: [propext, Classical.choice]
+'TER.Flagship1.preselection_reports_match_delivery_prefix' depends on axioms: [propext, Classical.choice]
+'TER.Flagship1.preselection_private_inputs' depends on axioms: [propext, Classical.choice]
+'TER.Flagship1.selection_consistent_at_fixed_agent_inputs' depends on axioms: [propext, Classical.choice]
+'TER.Flagship1.late_receipt_cannot_change_A_second_selection' depends on axioms: [propext, Classical.choice]
+'TER.selection_mem' does not depend on any axioms
+'TER.replay_factual' does not depend on any axioms
+'TER.mem_reportsBefore' depends on axioms: [propext, Quot.sound]
+'TER.Flagship1.trace_three_late' depends on axioms: [propext, Classical.choice]
+'TER.Flagship1.trace_three_early' depends on axioms: [propext, Classical.choice]
+'TER.Flagship1.trace_zero_late' depends on axioms: [propext, Classical.choice]
+'TER.Flagship1.trace_zero_early' depends on axioms: [propext, Classical.choice]
+'TER.Flagship1.one_unit_individually_fillable' does not depend on any axioms
+'TER.Flagship1.one_unit_cannot_fill_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TER.Flagship1.late_second_settlement_replay' depends on axioms: [propext, Classical.choice]

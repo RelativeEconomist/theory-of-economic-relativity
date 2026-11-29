@@ -30,6 +30,34 @@ For unittest's own verbose output, run it as a module instead:
 
     python3 -m unittest research.tests.test_24_cobweb_oscillation -v
 
+## Architectural Research
+
+### Canonical theory
+
+**Current baseline.** TER v0.6.0 defines the objects, axioms, and models used to assess TER specifications. [Canonical paper](../theory/academic.md)
+
+### Completed experiments
+
+- **Bank-run identification comparison (completed, synthetic).** TER, Architecture B, and the conventional model agreed on 648 exact histories, equilibrium sets, and forecast laws for the specified game. [Results and reproduction commands](experiments/bank_run_identification/comparison.md)
+- **Lean economics pilot (completed, kernel-verified).** Verified finite choice and joint resource conservation, and established overlap with TER for the one-stage model. [Pilot and proof checks](experiments/lean-econ-pilot/README.md)
+- **Earlier Architecture B bank-run experiments (completed, historical).** Compared TER v0.5.0 and Architecture B on coordination and funded insurance. [Coordination study](experiments/architecture-adversarial-bank-run.md) · [Structural study](experiments/architecture-adversarial-bank-run-structural.md)
+
+The mathematical checks establish results under their stated assumptions. Architecture-wide superiority remains untested.
+
+### Historical architectural proposals
+
+- **Independent adversarial review (historical review).** Examined TER v0.5.0's assumptions and boundaries. [Review](proposals/ter-independent-adversarial-review.md)
+- **v0.6.0 candidate (historical draft).** Proposed consolidating the axioms and making the formal interfaces explicit. [Candidate](proposals/ter-v0.6.0-candidate.md)
+- **v0.6.0 reconciliation (historical analysis).** Compared the review and the candidate and identified unresolved questions. [Reconciliation](proposals/ter-v0.6.0-reconciliation.md)
+- **Architecture B specification (historical draft).** Defined the independent state–decision–transition architecture used in the bank-run comparisons. [Specification](experiments/architecture-b-state-transition.md)
+
+### Current research priorities
+
+- **Flagship 1 – Two-period rationing with delayed receipts (completed, kernel-verified).** TER and an independent architecture both reproduce the frozen economic benchmark and pass Lean verification. Architectural superiority and empirical validity remain untested. [Comparison report](experiments/checkpoint5-review/checkpoint5-report-revised.md)
+- **Flagship 2 – Bank-run identification (completed baseline).** Reuse the frozen comparison to test settlement, replay, and what the evidence identifies. [Benchmark](experiments/bank_run_identification/comparison.md)
+- **Flagship 3 – Krugman Configuration K (completed reproduction).** Check TER's pricing, trade, and welfare results against the standalone analytical solution. [Configuration and assumptions](reproductions/krugman_1980_configuration.md)
+- **Teaching example – Lottery tickets (available).** Shows how different decision rules can match an initial choice and respond differently to odds disclosure. [Lottery example](tests/test_28_lottery_tickets.py)
+
 ## Academic Reproductions
 
 [`reproductions/`](reproductions/) holds reproductions of published models. Each has an independent analytical benchmark that does not import TER, a TER configuration run through `research.ter`, and tests comparing the two. Its configuration document maps the source model's assumptions to TER, and its validation document sets the validation order, anti-circularity rules, and what each result does and does not show.

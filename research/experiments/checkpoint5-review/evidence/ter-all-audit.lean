@@ -1,0 +1,25 @@
+import TERFlagship1
+#print axioms TER.Flagship1.joint_realization_satisfies_K
+#print axioms TER.Flagship1.request_bound
+#print axioms TER.Flagship1.stock_conservation
+#print axioms TER.Flagship1.persistence_requires_feasible_continuation
+#print axioms TER.Flagship1.selection_precedes_realization
+#print axioms TER.Flagship1.selected_from_Fhat
+#print axioms TER.Flagship1.run_allocation_constraints
+#print axioms TER.Flagship1.stock_carries_over
+#print axioms TER.Flagship1.run_stock_conservation
+#print axioms TER.Flagship1.deliveries_causal_and_truthful
+#print axioms TER.Flagship1.preselection_reports_match_delivery_prefix
+#print axioms TER.Flagship1.preselection_private_inputs
+#print axioms TER.Flagship1.selection_consistent_at_fixed_agent_inputs
+#print axioms TER.Flagship1.late_receipt_cannot_change_A_second_selection
+#print axioms TER.selection_mem
+#print axioms TER.replay_factual
+#print axioms TER.mem_reportsBefore
+#print axioms TER.Flagship1.trace_three_late
+#print axioms TER.Flagship1.trace_three_early
+#print axioms TER.Flagship1.trace_zero_late
+#print axioms TER.Flagship1.trace_zero_early
+#print axioms TER.Flagship1.one_unit_individually_fillable
+#print axioms TER.Flagship1.one_unit_cannot_fill_both
+#print axioms TER.Flagship1.late_second_settlement_replay

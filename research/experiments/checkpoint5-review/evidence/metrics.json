@@ -1,0 +1,206 @@
+{
+  "competitor": {
+    "details": {
+      "AxiomAudit.lean": {
+        "other": 58,
+        "physical": 72,
+        "substantive": 58
+      },
+      "IndependentArch.lean": {
+        "other": 10,
+        "physical": 10,
+        "substantive": 10
+      },
+      "IndependentArch/Allocation/Basic.lean": {
+        "defLines": 14,
+        "definitions": 7,
+        "other": 4,
+        "physical": 56,
+        "substantive": 18
+      },
+      "IndependentArch/Allocation/StockTheorems.lean": {
+        "defLines": 1,
+        "definitions": 1,
+        "other": 6,
+        "physical": 102,
+        "substantive": 72,
+        "theoremLines": 65,
+        "theorems": 5
+      },
+      "IndependentArch/Allocation/Theorems.lean": {
+        "other": 7,
+        "physical": 218,
+        "substantive": 152,
+        "theoremLines": 145,
+        "theorems": 17
+      },
+      "IndependentArch/Benchmark/Data.lean": {
+        "defLines": 8,
+        "definitions": 3,
+        "other": 5,
+        "physical": 46,
+        "substantive": 25,
+        "theoremLines": 12,
+        "theorems": 5
+      },
+      "IndependentArch/Benchmark/Information.lean": {
+        "defLines": 14,
+        "definitions": 9,
+        "other": 5,
+        "physical": 197,
+        "substantive": 117,
+        "theoremLines": 98,
+        "theorems": 12
+      },
+      "IndependentArch/Benchmark/Traces.lean": {
+        "defLines": 30,
+        "definitions": 8,
+        "other": 5,
+        "physical": 143,
+        "substantive": 95,
+        "theoremLines": 60,
+        "theorems": 15
+      },
+      "IndependentArch/Schedule/Basic.lean": {
+        "defLines": 116,
+        "definitions": 23,
+        "other": 6,
+        "physical": 214,
+        "substantive": 138,
+        "theoremLines": 16,
+        "theorems": 2
+      },
+      "IndependentArch/Schedule/Lists.lean": {
+        "other": 6,
+        "physical": 79,
+        "substantive": 60,
+        "theoremLines": 54,
+        "theorems": 7
+      },
+      "IndependentArch/Schedule/Privacy.lean": {
+        "defLines": 11,
+        "definitions": 4,
+        "other": 8,
+        "physical": 171,
+        "substantive": 125,
+        "theoremLines": 106,
+        "theorems": 7
+      },
+      "IndependentArch/Schedule/Theorems.lean": {
+        "defLines": 10,
+        "definitions": 4,
+        "other": 31,
+        "physical": 660,
+        "substantive": 514,
+        "theoremLines": 473,
+        "theorems": 50
+      }
+    },
+    "files": 15,
+    "groups": {
+      "benchmark": {
+        "defLines": 52,
+        "definitions": 20,
+        "other": 15,
+        "physical": 386,
+        "substantive": 237,
+        "theoremLines": 170,
+        "theorems": 32
+      },
+      "build and audit": {
+        "other": 68,
+        "physical": 82,
+        "substantive": 68
+      },
+      "general event engine": {
+        "defLines": 137,
+        "definitions": 31,
+        "other": 51,
+        "physical": 1124,
+        "substantive": 837,
+        "theoremLines": 649,
+        "theorems": 66
+      },
+      "general single-good allocation": {
+        "defLines": 15,
+        "definitions": 8,
+        "other": 17,
+        "physical": 376,
+        "substantive": 242,
+        "theoremLines": 210,
+        "theorems": 22
+      }
+    },
+    "sourceDigest": "9280653715091a2ae35d74fcc31d0467bcddd13b96f08ec3af11c4af59e0c2a7",
+    "theorem_names": 120
+  },
+  "ter": {
+    "details": {
+      "TERFlagship1.lean": {
+        "other": 1,
+        "physical": 1,
+        "substantive": 1
+      },
+      "TERFlagship1/Audit.lean": {
+        "other": 49,
+        "physical": 99,
+        "substantive": 49
+      },
+      "TERFlagship1/Rationing.lean": {
+        "defLines": 141,
+        "definitions": 40,
+        "other": 3,
+        "physical": 312,
+        "substantive": 246,
+        "theoremLines": 102,
+        "theorems": 14
+      },
+      "TERFlagship1/TER.lean": {
+        "defLines": 20,
+        "definitions": 6,
+        "other": 3,
+        "physical": 61,
+        "substantive": 44,
+        "theoremLines": 21,
+        "theorems": 3
+      },
+      "TERFlagship1/Traces.lean": {
+        "defLines": 42,
+        "definitions": 5,
+        "other": 3,
+        "physical": 133,
+        "substantive": 119,
+        "theoremLines": 74,
+        "theorems": 7
+      }
+    },
+    "files": 8,
+    "groups": {
+      "benchmark": {
+        "defLines": 183,
+        "definitions": 45,
+        "other": 6,
+        "physical": 445,
+        "substantive": 365,
+        "theoremLines": 176,
+        "theorems": 21
+      },
+      "build and audit": {
+        "other": 50,
+        "physical": 100,
+        "substantive": 50
+      },
+      "generic interfaces": {
+        "defLines": 20,
+        "definitions": 6,
+        "other": 3,
+        "physical": 61,
+        "substantive": 44,
+        "theoremLines": 21,
+        "theorems": 3
+      }
+    },
+    "sourceDigest": "076e94e3340a8dcf5129509e5ca74a884ad4b7cb97ff4eb26c67d98a45792c1c",
+    "theorem_names": 24
+  }
+}

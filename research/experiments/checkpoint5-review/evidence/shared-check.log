@@ -1,0 +1,4 @@
+'Checkpoint5.competitor_exact' depends on axioms: [propext]
+'Checkpoint5.ter_exact' depends on axioms: [propext, Classical.choice]
+'Checkpoint5.competitor_replay_exact' depends on axioms: [propext]
+'Checkpoint5.ter_replay_exact' depends on axioms: [propext, Classical.choice]
