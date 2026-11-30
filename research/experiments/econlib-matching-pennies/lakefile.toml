@@ -1,0 +1,19 @@
+name = "econlib-matching-pennies"
+version = "0.1.0"
+defaultTargets = ["EconlibMatchingPennies"]
+
+[[require]]
+name = "Econlib"
+git = "https://github.com/danlyng/Econlib.git"
+rev = "d7bd9477476cade1c6695c8891746048ceddc52f"
+
+# Canonical TER interface, compiled in place from the Flagship 1 sources (read only).
+[[lean_lib]]
+name = "TERFlagship1"
+srcDir = "../ter-flagship-1"
+roots = ["TERFlagship1.TER"]
+leanOptions = { warningAsError = true, autoImplicit = false }
+
+[[lean_lib]]
+name = "EconlibMatchingPennies"
+leanOptions = { warningAsError = true, autoImplicit = false }
