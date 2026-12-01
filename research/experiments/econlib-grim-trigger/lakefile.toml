@@ -1,0 +1,18 @@
+name = "econlib-grim-trigger"
+version = "0.1.0"
+defaultTargets = ["EconlibGrimTrigger"]
+
+[[require]]
+name = "Econlib"
+git = "https://github.com/danlyng/Econlib.git"
+rev = "d7bd9477476cade1c6695c8891746048ceddc52f"
+
+[[lean_lib]]
+name = "TERFlagship1"
+srcDir = "../ter-flagship-1"
+roots = ["TERFlagship1.TER"]
+leanOptions = { warningAsError = true, autoImplicit = false }
+
+[[lean_lib]]
+name = "EconlibGrimTrigger"
+leanOptions = { warningAsError = true, autoImplicit = false }
