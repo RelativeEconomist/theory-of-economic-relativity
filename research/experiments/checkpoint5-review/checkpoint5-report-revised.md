@@ -74,9 +74,12 @@ The final checks use the live TER manifest for the corrected implementation and 
 | [Shared Lean check](evidence/SharedCheck.lean) | `8f9303077b886ee00b9092ef2595c48806735a8f17339a8b5e8be3311912d9a6` |
 | [Frozen proposal](evidence/independent-architecture-proposal.md) | `1cfed746e453e83dfa8575274c9e383af6c7efbcc524d1024ed4af9bd88a45f9` |
 
-With Elan on `PATH`, set `flagship_ter_project` and `flagship_competitor_project` to the absolute paths of clean project copies and `flagship_evidence_dir` to the absolute path of the archived evidence. Retain the TER directory layout so its manifest can locate the canonical paper and methodology. Prepare the competitor’s dependency cache from its lockfile. The TER build includes its guarded axiom audit and `lateReversed` theorem. [TER reproduction commands](../ter-flagship-1/README.md#reproduce) · [Competitor dependency setup](evidence/competitor/README.md#verify)
+With Elan on `PATH`, run from the repository root. The commands extract TER snapshot `443fc56`, including its v0.6.0 paper. Set `flagship_competitor_project` to the absolute path of a clean competitor project copy and `flagship_evidence_dir` to the absolute path of the archived evidence. Prepare the competitor’s dependency cache from its lockfile. The TER build includes its guarded axiom audit and `lateReversed` theorem. [TER reproduction commands](../ter-flagship-1/README.md#reproduce) · [Competitor dependency setup](evidence/competitor/README.md#verify)
 
 ```sh
+flagship_ter_checkout=$(mktemp -d)
+git archive 443fc56 | tar -xf - -C "$flagship_ter_checkout"
+flagship_ter_project="$flagship_ter_checkout/research/experiments/ter-flagship-1"
 (cd "$flagship_ter_project" && shasum -a 256 -c SHA256SUMS && lake build &&
   lake env leanchecker --fresh -v TERFlagship1)
 (cd "$flagship_competitor_project" &&
@@ -85,7 +88,8 @@ With Elan on `PATH`, set `flagship_ter_project` and `flagship_competitor_project
   lake env lean AxiomAudit.lean && lake env lean "$flagship_evidence_dir/competitor-all-audit.lean")
 flagship_ter_path=$(cd "$flagship_ter_project" && lake env printenv LEAN_PATH)
 flagship_competitor_path=$(cd "$flagship_competitor_project" && lake env printenv LEAN_PATH)
-LEAN_PATH="$flagship_ter_path:$flagship_competitor_path" lean "$flagship_evidence_dir/SharedCheck.lean"
+(cd "$flagship_ter_project" &&
+  LEAN_PATH="$flagship_ter_path:$flagship_competitor_path" lean "$flagship_evidence_dir/SharedCheck.lean")
 ```
 
 ## Remaining methodological limitations

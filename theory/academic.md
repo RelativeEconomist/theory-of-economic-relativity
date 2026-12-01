@@ -1,6 +1,6 @@
 # Theory of Economic Relativity
 
-**Version:** 0.6.0
+**Version:** 0.6.1
 
 ## Abstract
 
@@ -284,9 +284,9 @@ The included actions encounter the same objective conditions, which may affect a
 
 ### 5.4 State Persistence Constraint
 
-Let $s_t$ denote the system state whose persistence is being assessed, with equality evaluated on the economically relevant properties. Declare a nonempty set $\mathcal T_t$ of later times in the continuation interval. In Model 5.5, $S_t$ denotes the opening objective system state and $T_t$ denotes the objective transition rule.
+Let $s_t$ denote the system state whose persistence is being assessed, with equality evaluated on the economically relevant properties. Declare the continuation interval $\mathcal T_t$, a nonempty set containing every later time the specification models in that interval. Equality at selected observation dates alone does not establish unchanged continuation. In Model 5.5, $S_t$ denotes the opening objective system state and $T_t$ denotes the objective transition rule.
 
-Write $\operatorname{CanContinue}_t(s_t;\mathcal T_t)$ for the feasibility of unchanged continuation over the interval. Evaluate it using the relevant objective conditions and constraints throughout that interval, specified independently of the proposed path. This evaluation can require conditions beyond those relevant to realization at $t$. Then
+Write $\operatorname{CanContinue}_t(s_t;\mathcal T_t)$ for the feasibility of $s_u=s_t$ at every $u\in\mathcal T_t$. Evaluate it along that unchanged continuation, using the relevant objective conditions and constraints throughout $\mathcal T_t$, specified independently of the realized path. This evaluation can require conditions beyond those relevant to realization at $t$. Then
 
 $$
 \neg\operatorname{CanContinue}_t(s_t;\mathcal T_t)
@@ -399,7 +399,7 @@ Importantly, amplification alone does not imply instability or imbalance. Strong
 
 ### 5.7 Equilibrium Consistency
 
-When a specification studies equilibrium, declare the candidate configurations and the conditions that define the source model's equilibrium concept. These can include feasibility, optimality against admitted deviations, or consistency of expectations with the law induced by the specified mechanisms. Each condition applies on the histories or information sets required by that concept. For example, an informative-price model may require beliefs conditional on the agent's signal and received price to match the corresponding law under the equilibrium price function. Solving the conditions simultaneously establishes consistency. Any price treated as observed when an agent selects must reach the agent through a specified pre-choice information path.
+When a specification studies equilibrium, declare the candidate configurations and the conditions that define the source model's equilibrium concept. These can include feasibility, optimality against admitted deviations, or consistency of expectations with the law induced by the specified mechanisms. Each condition applies on the histories or information sets required by that concept. For example, an informative-price model may require beliefs conditional on the agent's signal and received price to match the corresponding law under the equilibrium price function. Solving the conditions simultaneously establishes consistency. Observed, quoted, or projected prices are agent-side information in $M_{i,t}$, distinct from transaction prices and other realized results of $R$. Any price treated as observed when an agent selects must reach the agent through a specified pre-choice information path. A transaction price produced by an earlier $R$ can enter $M_{i,t}$ once information about it is delivered to the agent, and the specification declares price or price-law consistency as a condition $Q_j$ only when the source equilibrium concept requires it.
 
 For a declared candidate domain $\mathcal W$ and consistency predicates $Q_j$, the equilibrium set is
 

@@ -8,12 +8,14 @@ an infinite horizon, and common discount `1/2`.
 
 ## Mapping and proofs
 
-Each player's objective is discounted payoff maximization. The delivered public
-history is `M`, and both pure actions belong to the perceived menu. `V` combines
-the current payoff from joint `R` with Econlib's normalized infinite continuation
-value under grim trigger. It values each own action against the opponent's
-prescribed grim-trigger action at the same history. `valuation_eq_oneShot` identifies this with Econlib's
-value after changing just the current action. Cooperation and defection have
+Each player's objective is discounted payoff maximization, and both pure actions
+belong to the perceived menu. `M` includes the delivered public history, the assumed
+stage game, and the opponent's assumed grim-trigger strategy. The Lean selector takes
+the history as input and fixes the game and opponent strategy in `V`. For each own
+action, `V` uses the opponent's prescribed action at that history and combines the
+current payoff from joint `R` with Econlib's normalized infinite continuation value.
+`valuation_eq_oneShot` identifies this with Econlib's value after changing just the
+current action. Cooperation and defection have
 values `(3,3)` after an all-cooperation history and `(1/2,1)` otherwise.
 `D` compares these values. Cooperation on a tie is a rule of this model, not
 part of Econlib's source; it breaks the clean-history tie in favour of the source

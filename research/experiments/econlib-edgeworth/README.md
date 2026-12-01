@@ -18,7 +18,7 @@ optimization and market clearing jointly determining prices and allocations.
 | TER | Here |
 |---|---|
 | `G_a`, `V_a` | Cobb–Douglas tastes `cdU`; `V = cdU.uTotal` |
-| `M_a` | the observed price `p` (> 0) and own endowment |
+| `M_a` | the positive candidate price `p` available before selection and the consumer's known own endowment |
 | `F̂_a` | Econlib's budget set at `p` and own endowment wealth |
 | `D_a`, `C_a` | any maximizing `TER.DecisionProcess`; `Dstar` is one |
 | `F` | objective endowments `(2,1)`, `(1,2)` |
@@ -45,8 +45,8 @@ All depend only on `propext`, `Classical.choice`, `Quot.sound`; the full closure
 - **`R` is a record, not a market.** It computes aggregate excess demand for any supplied
   profile of selections, on or off equilibrium. It does not execute or record transfers, and
   no trading, rationing or delivery rule is modelled.
-- **Common price before choice.** Both consumers receive the same candidate price `p` in `M_a`
-  before selecting. The information path that delivers it is not modelled.
+- **Common price before choice.** Each consumer's `M_a` holds the same candidate price `p`
+  as a supplied input before selection.
 - **Prices are determined, not adjusted.** The §5.7 conditions determine equilibrium relative
   prices (the ray `t•(1,1)`). The analyst solves them without an institutional clearing rule,
   and no price-adjustment process is modelled.

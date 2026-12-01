@@ -34,7 +34,7 @@ For unittest's own verbose output, run it as a module instead:
 
 ### Canonical theory
 
-**Current baseline.** TER v0.6.0 defines the objects, axioms, and models used to assess TER specifications. [Canonical paper](../theory/academic.md)
+**Current baseline.** TER v0.6.1 defines the objects, axioms, and models used to assess TER specifications. [Canonical paper](../theory/academic.md)
 
 ### Completed experiments
 

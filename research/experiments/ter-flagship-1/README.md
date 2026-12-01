@@ -60,10 +60,12 @@ The separate `trace_late_reversed` regression delivers A's period-2 receipt at s
 
 The project pins Lean **4.37.0-rc1** (`0b77e12952ad39077d80d8bd6b66d601f225c321`) and Lake **5.0.0-src+0b77e12**. It uses Lean's library alone. The model and proofs take 538 lines across three modules. The audit adds 103 lines. The run uses two joint settlements, four deliveries, and one collection with fixed-size profiles. Proofs use subtype membership, reduction, finite case splits, and `omega` for natural-number arithmetic. [Audit.lean](TERFlagship1/Audit.lean) checks all 25 public theorems for their exact transitive axiom dependencies. Their union is `propext`, `Classical.choice`, and `Quot.sound`.
 
-With Elan's `lake` on `PATH`, run from the repository root:
+`SHA256SUMS` pins the TER v0.6.0 paper. With Elan's `lake` on `PATH`, run from the repository root to verify the historical snapshot `443fc56` in a temporary directory.
 
 ```sh
-cd research/experiments/ter-flagship-1
+flagship_ter_checkout=$(mktemp -d)
+git archive 443fc56 | tar -xf - -C "$flagship_ter_checkout"
+cd "$flagship_ter_checkout/research/experiments/ter-flagship-1"
 shasum -a 256 -c SHA256SUMS
 lake build
 lake env leanchecker --fresh -v TERFlagship1
