@@ -223,7 +223,7 @@ export const scenarios: Scenario[] = [
         key: "O",
         symbol: "O",
         name: "Realized outcome",
-        definition: "Realized outcome associated with the selected action.",
+        definition: "Agent's realized outcome at t, which may follow an earlier selected action.",
         mapping: "Not modeled: the scenario ends at the selected action.",
         testTreatment: "Not modeled",
       },
@@ -375,7 +375,7 @@ export const scenarios: Scenario[] = [
         key: "O",
         symbol: "O",
         name: "Realized outcome",
-        definition: "Realized outcome associated with the selected action.",
+        definition: "Agent's realized outcome at t, which may follow an earlier selected action.",
         mapping: "Not modeled: the scenario ends at the selected action.",
         testTreatment: "Not modeled",
       },
@@ -519,7 +519,7 @@ export const scenarios: Scenario[] = [
         symbol: "O",
         name: "Realized outcome",
         definition:
-          "Realized outcome associated with the selected action.",
+          "Agent's realized outcome at t, which may follow an earlier selected action.",
         mapping:
           "No transaction is carried out. A selection does not establish that a trade or sale occurred.",
       },
@@ -612,7 +612,7 @@ export const scenarios: Scenario[] = [
     title: "Supply and Demand",
     category: "Markets",
     summary:
-      "Independent buyer and seller decisions aggregate into demand, supply, and a market-clearing price.",
+      "Buyer and seller decisions at quoted candidate prices are counted to find the market-clearing price.",
     sourceLabel: "Test 7",
     introduction: [
       "At a given price, how many buyers want to buy, and how many sellers want to sell?",
@@ -718,7 +718,7 @@ export const scenarios: Scenario[] = [
         name: "Decision process",
         definition: "Process through which the agent selects among perceived feasible actions. It may condition directly on the model of reality and may use valuation when applicable.",
         mapping:
-          "Each buyer compares buying with not buying, and each seller compares selling with not selling. The action with the higher value is selected. If the two actions have equal value, the test is configured so the agent transacts.",
+          "Each buyer compares buying with not buying, and each seller compares selling with not selling. The action with the higher value is selected. If the two actions have equal value, the test is configured so the buyer selects buy or the seller selects sell.",
         testTreatment: "Fixed",
       },
       {
@@ -733,7 +733,7 @@ export const scenarios: Scenario[] = [
         key: "O",
         symbol: "O",
         name: "Realized outcome",
-        definition: "Realized outcome associated with the selected action.",
+        definition: "Agent's realized outcome at t, which may follow an earlier selected action.",
         mapping:
           "No realized outcome is modeled. The test counts the buyers' and sellers' selected actions at each candidate price to get quantity demanded, quantity supplied, and excess demand. This counting is a test-specific analysis, not R, and its results are not a TER outcome. A candidate price clears the market when quantity demanded equals quantity supplied.",
         testTreatment: "Not modeled; test-specific counting",
@@ -1103,7 +1103,7 @@ export const scenarios: Scenario[] = [
         key: "O",
         symbol: "O",
         name: "Realized outcome",
-        definition: "Realized outcome associated with the selected action.",
+        definition: "Agent's realized outcome at t, which may follow an earlier selected action.",
         mapping:
           "The reality rule takes the selected action and the scenario's own private-value and external-effect data and reports {O_i,t}: the private value, the external effect, and this test's specified social value, defined here as private value plus external effect. This is a single-agent specification, so no system outcome {O_t} is defined.",
         testTreatment: "Result",
@@ -1264,7 +1264,7 @@ export const scenarios: Scenario[] = [
         key: "O",
         symbol: "O",
         name: "Realized outcome",
-        definition: "Realized outcome associated with the selected action.",
+        definition: "Agent's realized outcome at t, which may follow an earlier selected action.",
         mapping:
           "Realized production, {O_i,t}, once the already-selected action meets the scenario's permission data: 60 units for the accurate producer, 60 units for the mistaken producer (capped down from the 100 it selected), and 0 units for the severely mismatched producer. This is an agent-level specification (Model 5.2); no system outcome {O_t} is defined. This test's own reality rule never re-runs the decision process or valuation — it only measures how much of the already-selected action the permission data allows. Implementation: capacity_constrained_realization.",
         testTreatment: "Result",
@@ -1425,7 +1425,7 @@ export const scenarios: Scenario[] = [
         key: "O",
         symbol: "O_i,t",
         name: "Realized outcome",
-        definition: "Realized outcome associated with the selected action.",
+        definition: "Agent's realized outcome at t, which may follow an earlier selected action.",
         mapping:
           "The action the agent experienced, returned by the simulator. This is a single-agent specification (Model 5.2), so no system outcome {O_t} is defined.",
         testTreatment: "Output",

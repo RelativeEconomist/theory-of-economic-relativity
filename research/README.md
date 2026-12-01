@@ -8,7 +8,7 @@ In short: this file is *how to use the software* — the API, test structure, an
 
 ## Start Here
 
-1. Read the core architecture — [root README](../README.md) or [`theory/academic.md`](../theory/academic.md) §5 for the formal models.
+1. Read the [formal architecture](../theory/academic.md#5-formal-architecture) or the [v0.6.0 release notes draft](proposals/ter-v0.6.0-release-notes.md).
 2. Review the modeling guidance in [`ter-methodology-notes.md`](ter-methodology-notes.md) before writing a new specification.
 3. Run the suite and read [`test_01_basic_agent_choice.py`](tests/test_01_basic_agent_choice.py) — the simplest scenario, and the clearest map from a plain economic question to the API below.
 4. Modify an existing test.
@@ -29,6 +29,46 @@ Run a single test file by its path, from the repo root:
 For unittest's own verbose output, run it as a module instead:
 
     python3 -m unittest research.tests.test_24_cobweb_oscillation -v
+
+## Architectural Research
+
+### Canonical theory
+
+**Current baseline.** TER v0.6.1 defines the objects, axioms, and models used to assess TER specifications. [Canonical paper](../theory/academic.md)
+
+### Research status and reproduction
+
+Use the flagship benchmarks and shared interfaces as baselines for new work. Historical pilots, proposals, and evidence stay at their recorded paths.
+
+Keep the TER repository layout and run Lake from each project directory. Its `lean-toolchain` pins Lean and `lake-manifest.json` pins the exact library revisions. Ignored `.lake/` caches are disposable. For historical results, use the TER commit named in the reproduction recipe. Flagship 1 uses `443fc56`, which contains the v0.6.0 paper required by its checksum manifest. [Flagship 1 reproduction](experiments/ter-flagship-1/README.md#reproduce)
+
+The four Econlib correspondences reuse Daniel Lyng's Econlib at `d7bd947`, whose lockfile pins Mathlib and Optlib. The competitor and historical pilot pin Mathlib separately. These libraries use Apache 2.0. [Econlib source](https://github.com/danlyng/Econlib/tree/d7bd9477476cade1c6695c8891746048ceddc52f) · [Econlib license](https://github.com/danlyng/Econlib/blob/d7bd9477476cade1c6695c8891746048ceddc52f/LICENSE) · [Mathlib license](https://github.com/leanprover-community/mathlib4/blob/8a178386ffc0f5fef0b77738bb5449d50efeea95/LICENSE) · [Optlib license](https://github.com/danlyng/optlib/blob/14bc8b7c3a47f29cc00625c4d3497ac0abd3d1b8/LICENSE.txt)
+
+### Completed experiments
+
+- **Bank-run identification comparison (completed, synthetic).** TER, Architecture B, and the conventional model agreed on 648 exact histories, equilibrium sets, and forecast laws for the specified game. [Results and reproduction commands](experiments/bank_run_identification/comparison.md)
+- **Lean economics pilot (completed, historical, kernel-verified).** Verified finite choice and joint resource conservation, and established overlap with TER for the one-stage model. [Pilot and proof checks](experiments/lean-econ-pilot/README.md)
+- **Econlib Cobb–Douglas correspondence (completed, kernel-verified).** Econlib's verified Cobb–Douglas demand theorem maps into TER Model 5.1 with the `DecisionProcess` interface unchanged. Maximizing selection equals unique demand. Correctly perceived prices and wealth guarantee objective affordability. [Correspondence and reproduction](experiments/econlib-cobb-douglas/README.md)
+- **Econlib matching-pennies correspondence (completed, kernel-verified).** Econlib's verified matching-pennies theorems map into TER §§5.1, 5.3 and 5.7 with TER's interfaces unchanged. Belief consistency and optimality against mixed deviations hold exactly at the uniform profile. Stochastic selection is not executed. [Correspondence and reproduction](experiments/econlib-matching-pennies/README.md)
+- **Econlib Edgeworth-box correspondence (completed, kernel-verified).** Econlib's verified Cobb–Douglas exchange equilibrium maps into TER §§5.1, 5.3 and 5.7 with TER's interfaces unchanged. The TER equilibrium conditions coincide with Econlib's Walrasian equilibrium, fixing relative prices and the allocation. Price adjustment and trade execution are not modelled. [Correspondence and reproduction](experiments/econlib-edgeworth/README.md)
+- **Econlib grim-trigger correspondence (completed, kernel-verified).** Econlib's verified grim-trigger equilibrium of the repeated Prisoner's Dilemma maps into TER §§5.1, 5.3 and 5.5 with TER's interfaces unchanged. Realized profiles are published once per round before the next selection, and the history-dependent TER selection reproduces the source's subgame-perfect strategy. [Correspondence and reproduction](experiments/econlib-grim-trigger/README.md)
+- **Earlier Architecture B bank-run experiments (completed, historical).** Compared TER v0.5.0 and Architecture B on coordination and funded insurance. [Coordination study](experiments/architecture-adversarial-bank-run.md) · [Structural study](experiments/architecture-adversarial-bank-run-structural.md)
+
+The mathematical checks establish results under their stated assumptions. Architecture-wide superiority remains untested.
+
+### Historical architectural proposals
+
+- **Independent adversarial review (historical review).** Examined TER v0.5.0's assumptions and boundaries. [Review](proposals/ter-independent-adversarial-review.md)
+- **v0.6.0 candidate (historical draft).** Proposed consolidating the axioms and making the formal interfaces explicit. [Candidate](proposals/ter-v0.6.0-candidate.md)
+- **v0.6.0 reconciliation (historical analysis).** Compared the review and the candidate and identified unresolved questions. [Reconciliation](proposals/ter-v0.6.0-reconciliation.md)
+- **Architecture B specification (historical draft).** Defined the independent state–decision–transition architecture used in the bank-run comparisons. [Specification](experiments/architecture-b-state-transition.md)
+
+### Current research priorities
+
+- **Flagship 1 – Two-period rationing with delayed receipts (completed, kernel-verified).** TER and an independent architecture both reproduce the frozen economic benchmark and pass Lean verification. Architectural superiority and empirical validity remain untested. [Comparison report](experiments/checkpoint5-review/checkpoint5-report-revised.md)
+- **Flagship 2 – Bank-run identification (completed baseline).** Reuse the frozen comparison to test settlement, replay, and what the evidence identifies. [Benchmark](experiments/bank_run_identification/comparison.md)
+- **Flagship 3 – Krugman Configuration K (completed reproduction).** Check TER's pricing, trade, and welfare results against the standalone analytical solution. [Configuration and assumptions](reproductions/krugman_1980_configuration.md)
+- **Teaching example – Lottery tickets (available).** Shows how different decision rules can match an initial choice and respond differently to odds disclosure. [Lottery example](tests/test_28_lottery_tickets.py)
 
 ## Academic Reproductions
 
@@ -65,17 +105,17 @@ The one deliberate exception is [`test_07_supply_and_demand.py`](tests/test_07_s
 
 ## The TER Components, in Plain Language
 
-Every TER agent decision can be described with nine components. Full formal definitions live in [`theory/academic.md`](../theory/academic.md) §3; boundary distinctions between components (e.g. `M` vs. `F̂`, `G` vs. `V`) live in [`ter-methodology-notes.md`](ter-methodology-notes.md) (Variable Placement). Notation is given for reference; you don't need to know it to read or write a test.
+The symbols below describe selection, realization, and their inputs. [Canonical definitions](../theory/academic.md#3-core-definitions) · [Variable placement](ter-methodology-notes.md#variable-placement)
 
 - **Objective (G)** — what the agent is trying to achieve.
 - **Model of reality (M)** — what the agent believes or knows, right or wrong.
-- **Objective feasible state of reality (F_t)** — what reality permits, regardless of belief. It is not agent specific: it is one state that every action taken at time `t` encounters. It is never an input to `D`.
-- **Perceived feasible set (F̂)** — what the agent believes is possible.
-- **Valuation (V)** — how the agent scores a possible action.
-- **Horizon (H)** — how far ahead the agent looks when it decides.
-- **Decision process (D)** — how the agent picks among what it believes is feasible.
+- **Objective feasible state of reality (F_t)** — the objective conditions and constraints relevant when selected actions are realized. The specification may approximate them.
+- **Perceived feasible set (F̂)** — the actions the agent perceives as available to attempt.
+- **Valuation (V)** — how the agent evaluates an action when it uses valuation.
+- **Time horizon (H)** — which future consequences it considers in valuation.
+- **Decision process (D)** — how the agent selects from `F̂` using its own inputs.
 - **Selected action (C)** — the action the agent actually chose.
-- **Outcome (O)** — what happened once the choice met reality: `O_{i,t}` in an agent-level specification, `O_t` where contemporaneous interactions among agents are explicitly modeled. `R` is the reality function that produces it.
+- **Outcome (O)** — what the reality function `R` delivers. `O_{i,t}` is an individual outcome. `O_t` is the system outcome of joint realization.
 
 A test's docstring should name only the components that matter for *that* test, in this plain-language-first style — not repeat this whole list every time. See `test_01`'s or `test_08`'s "TER instantiation" table for the pattern.
 
@@ -83,7 +123,7 @@ A test's docstring should name only the components that matter for *that* test, 
 
 - **`AgentSpec`** — one agent's G, M, F̂, V, H, D, declared as data: `objective`, `model_of_reality`, `perceived_feasible_set`, `valuation`, `valuation_rule`, `decision_process`, `decision_parameters`, `horizon` — plus `update_rule`, how the agent turns what it observes into changed beliefs or perceptions (Model 5.5).
 - **`AgentGroup`** — a convenience for declaring several structurally identical agents at once: `AgentGroup(base=BASE_AGENT, count=3, name_prefix="seller", model_of_reality={...})` produces `seller_1`, `seller_2`, `seller_3` as ordinary `AgentSpec`s. It's sugar for a loop over `AgentSpec.variant()`, not a TER primitive — reach for it only when a test would otherwise repeat the same agent construction several times (see `test_04_asymmetric_information.py`, `test_09_bank_run.py`).
-- **`Scenario`** — the agents, the initial objective state `F_0` (`initial_state`) and `parameters` (fixed scenario conditions), and (optionally) the `reality`, `transition`, and `observation` rules and the `schedule` that govern interaction and change over time.
+- **`Scenario`** — the agents, `initial_state`, fixed `parameters`, and optional reality, transition, observation, and scheduling rules.
 - **Shared rule functions** — reusable D/V/R/transition/observation/update implementations in `research.ter.rules`, such as `maximize_value`, `satisfice`, `net_value`, and `social_value_reality`. Import and pass the function directly.
 - **`run_scenario(scenario)`** — executes it and returns a `ScenarioResult`.
 - **`AgentResult`** — what `result.agent(name)` gives you back: one agent's final state and outcome, addressed by name.
@@ -98,11 +138,11 @@ The canonical architecture is defined in `theory/academic.md` §3 and §5; this 
 | --- | --- | --- |
 | `G` | `AgentSpec.objective` / `AgentState.objective` | the objective value itself |
 | `M` | `AgentSpec.model_of_reality` / `AgentState.model_of_reality` | a dict of beliefs; changes only through the agent's own `update_rule`, applied to what it observes |
-| `F_t` | no dedicated field: the objective state (`Scenario.initial_state` as `F_0`, advanced only by the `transition`) and `Scenario.parameters` may encode conditions and constraints relevant to what `F_t` permits | implementation fields, not TER primitives; no single field is identical to `F_t`. Not an `AgentSpec`/`AgentState` field; never read by a decision process |
+| `F_t` | The objective conditions relevant to `R`, represented by scenario state and parameters | The runner advances objective state through the `transition`. `D` receives the agent's own inputs. |
 | `F̂` | `AgentSpec.perceived_feasible_set` / `AgentState.perceived_feasible_set` | agent-side; what the decision process selects from. Not a copy of what the scenario permits. A list, or an `Interval` / `Region` from `research.ter.feasible` for continuous or multidimensional actions; `C ∈ F̂` is checked by membership |
 | `V` | `AgentSpec.valuation` (data) + `AgentSpec.valuation_rule` (a callable) | `valuation` is declarative data (e.g. a value map); `valuation_rule` is the function that reads it and returns a score. Together they implement `V`. |
 | `H` | `AgentSpec.horizon` / `AgentState.horizon` | carried as data; no shared rule currently reads it |
-| `D` | `AgentSpec.decision_process` (a callable) + `AgentSpec.decision_parameters` (data) | the function implements `D`, which reads `F̂`, `G`, `M`, `V`, `H` and never `F_t`; `decision_parameters` configures it (e.g. `search_limit`, `search_order`) — not a new primitive |
+| `D` | `AgentSpec.decision_process` (a callable) + `AgentSpec.decision_parameters` (data) | selects from `F̂` and may use `M` and `V`. When used, `V` is conditioned on `G`, `M`, and `H`. Objective `F_t` enters realization through `R`. `decision_parameters` configures `D` (e.g. `search_limit`, `search_order`). |
 | `C` | return value of `select_action()` (`research/ter/decision.py`); read back as `AgentResult.selected_action` | the action actually selected |
 | `O` | the `RealityResult` the `reality` rule returns — `.system` is `O_t`, `.agents[name]` is `O_{i,t}` — recorded on `ScenarioResult.trace[t].reality`; read back per agent via `AgentResult` | `O_{i,t}` (Model 5.2) or `O_t` (Model 5.3), by the scope of the specification; the framework defines no aggregation of `O_{i,t}` into `O_t` |
 | `R` | `Scenario.reality` (a callable) | implements the Model 5.2 relation for `O_{i,t}` in an agent-level specification and the Model 5.3 relation for `O_t` where interactions are explicitly modeled — the rule itself, not its output |
@@ -126,12 +166,12 @@ In practice: `objective`, `model_of_reality`, `valuation`, `valuation_rule`, `de
 
 1. **Schedule** (`Schedule.simultaneous()` — the default — or `Schedule.sequential("a", "b")`) names the actors. Inactive agents do not decide and contribute no action. Sequential schedules cycle over `periods`.
 2. Every actor selects `C_i,t` from a frozen copy of its own state (Model 5.1), before anything at `t` is realized.
-3. **`reality`** — `R(actions, objective_state, parameters) -> RealityResult`. `actions` maps actor name to action; `objective_state` is `F_t`, frozen. `RealityResult.system` is `O_t`; `RealityResult.agents[name]` is `O_i,t`, derived from the same joint realization where it depends on the interaction. R never changes `F`. Without a reality rule, nothing is realized.
-4. **`transition`** — `(objective_state, reality, parameters) -> objective_state`: `F_t → F_t+1`. Without one, `F` carries forward unchanged.
-5. **`observation`** — `(agents, actions, reality, objective_state, parameters) -> {name: data}`: what each agent learns (it sees `F_t+1`). An agent with no entry learns nothing.
+3. **`reality`** — `R(actions, objective_state, parameters) -> RealityResult`. It reads selected actions and the relevant objective conditions from frozen inputs. `RealityResult.system` and `.agents[name]` carry the system and individual outcomes of that realization.
+4. **`transition`** — `(objective_state, reality, parameters) -> objective_state`. It advances objective state from the realized result. Without one, the objective state carries forward.
+5. **`observation`** — `(agents, actions, reality, objective_state, parameters) -> {name: data}`. The callback receives the post-transition state. Each agent receives only its own entry.
 6. **`AgentSpec.update_rule`** — `(agent, observation) -> {component: new value}`: the agent's own rule for turning its `Observation` into a new `M`, `F̂`, `G`, `V` data, `H`, or `decision_parameters`. It sees only its own `UpdateView` and that observation — never `F` or `O` — and cannot replace the agent's decision or valuation rule. This is the only way agent state changes.
 
-`initial_state` is `F_0` and nothing else — no `"period"` or other bookkeeping. Initial beliefs belong in each agent's `model_of_reality` (`M_0`): an update only ever follows an observed outcome. Every rule must be deterministic; there is no randomness source yet.
+Initialize `model_of_reality` with information available before the first choice. Use an earlier stage to deliver information for a later choice. The runner supplies no random stream. For replayable scenarios, record resolved draws as part of the relevant realization conditions.
 
 ### Result API
 
@@ -143,11 +183,11 @@ result.trace[t].actions[name]           # C_i,t
 result.trace[t].reality.system          # O_t
 result.trace[t].reality.agent(name)     # O_i,t
 result.trace[t].observations[name]      # what that agent received
-result.trace[t].objective_state         # F_t+1
+result.trace[t].objective_state         # objective state after the transition
 result.trace[t].agents[name]            # that agent's state after its update
-result.trace.objective_state_before(t)  # F_t
+result.trace.objective_state_before(t)  # recorded objective state for realization
 result.trace.agents_before(t)           # every agent's state when t's actors decided
-result.history                          # [F_0, F_1, ..., F_T]; result.initial is F_0, result.final is F_T
+result.history                          # recorded objective states, from result.initial to result.final
 
 result.agent(name)                      # AgentResult from that agent's last decision point
 result.agent(name).outcome_for(action)  # counterfactual re-run of R there, this agent's action replaced

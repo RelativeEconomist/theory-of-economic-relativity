@@ -22,6 +22,8 @@ import FHat from "../ui/FHat.astro";
           <span>
             D(<FHat /><span class="eq-comma">, </span>M<span class="eq-comma">, </span>V(· | G<span class="eq-comma">, </span>M<span class="eq-comma">, </span>H))
           </span>
+          <span class="operator">∈</span>
+          <span><FHat /></span>
         </div>
 
         <p class="equation-note">
@@ -47,6 +49,8 @@ import FHat from "../ui/FHat.astro";
           The selected action then encounters the objective feasible state of
           reality relevant when it is realized, producing the realized outcome.
           The agent does not need to know F<sub>t</sub> when it decides.
+          An existing state can persist unchanged only while its continuation
+          remains objectively feasible.
         </p>
       </div>
 
@@ -105,7 +109,7 @@ import FHat from "../ui/FHat.astro";
 
           <div class="variable-row">
             <dt>O</dt>
-            <dd>Realized outcome associated with the selected action</dd>
+            <dd>Agent's realized outcome at t, which may follow an earlier selected action</dd>
           </div>
         </dl>
       </section>

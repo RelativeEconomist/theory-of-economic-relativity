@@ -21,7 +21,7 @@ const ROWS: Row[] = [
   { key: "C", symbol: "C", name: "Selected action", definition: "Action selected by the agent." },
   { key: "F", symbol: "F_t", name: "Objective feasible state of reality", definition: "The objectively realized conditions and constraints relevant when the selected action(s) at decision point t are realized. Not agent specific, and not an input to the decision process." },
   { key: "R", symbol: "R", name: "Reality function", definition: "Maps the selected action(s) and the relevant objectively realized state F_t to the realized outcome; its arguments depend on model scope." },
-  { key: "O", symbol: "O", name: "Realized outcome", definition: "Realized outcome associated with the selected action." },
+  { key: "O", symbol: "O", name: "Realized outcome", definition: "Agent's realized outcome at t, which may follow an earlier selected action." },
 ];
 
 const SHARED: Partial<Record<Key, string>> = {

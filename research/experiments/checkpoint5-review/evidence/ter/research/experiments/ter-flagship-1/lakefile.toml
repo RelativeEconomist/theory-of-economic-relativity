@@ -1,0 +1,10 @@
+name = "ter-flagship-1"
+version = "0.1.0"
+defaultTargets = ["TERFlagship1"]
+
+[leanOptions]
+warningAsError = true
+autoImplicit = false
+
+[[lean_lib]]
+name = "TERFlagship1"

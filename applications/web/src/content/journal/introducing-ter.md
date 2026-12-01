@@ -9,6 +9,8 @@ cover:
 draft: false
 ---
 
+*Editorial note: this article describes TER v0.5. For the current version, see the [theory](/theory/).*
+
 Economic models help us understand decisions, markets, and institutions. They make different assumptions about what people know, what they value, which actions they consider, and how their choices produce outcomes.
 
 The Theory of Economic Relativity (TER) proposes a common framework for expressing these relationships. Built on established economic principles, it aims to make models easier to inspect, compare, and reproduce while preserving their distinct assumptions.
