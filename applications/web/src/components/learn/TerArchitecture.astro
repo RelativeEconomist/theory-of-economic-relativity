@@ -36,7 +36,7 @@ const rows = compact ? components.filter((component) => component.testTreatment 
 // The valuation-using case of Model 5.1, rendered at build time. Outer
 // parentheses stay at text size so they do not dominate the inline formula.
 const decisionEquation = katex.renderToString(
-  String.raw`C_{i,t} = D_{i,t}(\hat{F}_{i,t}, M_{i,t}, V_{i,t}(\cdot \mid G_{i,t}, M_{i,t}, H_{i,t}))`,
+  String.raw`C_{i,t} = D_{i,t}(\hat{F}_{i,t}, M_{i,t}, V_{i,t}(\cdot \mid G_{i,t}, M_{i,t}, H_{i,t})) \in \hat{F}_{i,t}`,
   { throwOnError: true },
 );
 // Model 5.2's outcome equation as written in theory/academic.md.
@@ -51,7 +51,7 @@ const jointOutcomeEquation = katex.renderToString(
   {showEquations && <a
     class="equation card"
     href="/theory/#51-agent-decision-model"
-    aria-label="Model 5.1, the Agent Decision Model: C sub i,t equals D sub i,t of F-hat sub i,t, M sub i,t, and V sub i,t given G sub i,t, M sub i,t, H sub i,t"
+    aria-label="Model 5.1, the Agent Decision Model: C sub i,t equals D sub i,t of F-hat sub i,t, M sub i,t, and V sub i,t given G sub i,t, M sub i,t, H sub i,t, which belongs to F-hat sub i,t"
   >
     <span class="formula" set:html={decisionEquation} aria-hidden="true" />
   </a>}
