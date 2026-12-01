@@ -2,8 +2,8 @@ import Lean
 
 namespace TER
 
-/-- Model 5.1, deterministic selection without valuation or a choice draw.
-    `B` ranges over admitted agent-side tuples. -/
+/-- Model 5.1. Selection is deterministic given an admitted agent-side tuple of type `B`.
+    The tuple may include valuation or a choice draw. -/
 def DecisionProcess (B Action : Type) (Fhat : B → Action → Prop) :=
   (agentSide : B) → {action : Action // Fhat agentSide action}
 

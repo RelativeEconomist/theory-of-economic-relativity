@@ -16,7 +16,7 @@ theorem CobbDouglasUtility.argmaxRel_budgetSetAt (cd : CobbDouglasUtility L) (hL
 ```
 
 It is applied directly in `argmax_eq` and is not reproved. TER's interface is
-`research/experiments/ter-flagship-1/TERFlagship1/TER.lean` (SHA-256 `eede66ba…a14f`),
+`research/experiments/ter-flagship-1/TERFlagship1/TER.lean` (SHA-256 `5dcb27bc…e2df`),
 compiled in place.
 
 ## Mapping (§5.1)
@@ -53,8 +53,9 @@ Each depends only on `propext`, `Classical.choice` and `Quot.sound`.
 ## What this does and does not show
 
 **Proven:** for this one consumer problem, TER's selection boundary admits Econlib's
-utility-maximizing rule, its selection is exactly Marshallian demand, and perceived and
-objective feasibility stay separate types that coincide only under correct perception.
+utility-maximizing rule, which selects Marshallian demand. Correct perception guarantees
+objective affordability. At the correct prices, underestimating wealth also leaves every
+perceived-feasible choice objectively affordable.
 
 **Untested:** whether TER's interface eases or improves economic modelling generally.
 Not exercised: strategic interaction, beliefs about others, stochastic choice, Models 5.2–5.7,

@@ -67,7 +67,8 @@ The final checks use the live TER manifest for the corrected implementation and 
 
 | Input | SHA-256 |
 |---|---|
-| [Current TER manifest](../ter-flagship-1/SHA256SUMS) | `2b66487ef9ef232949196c2caff712854c929fc39dfa469021ae67952c6286b3` |
+| TER manifest used in the final checks | `2b66487ef9ef232949196c2caff712854c929fc39dfa469021ae67952c6286b3` |
+| [Current TER manifest](../ter-flagship-1/SHA256SUMS) after the `DecisionProcess` documentation edit | `a45f6450505792218a927de5fa9b997c2238d6154968c0aef5bc476ee442dfd9` |
 | [Competitor manifest](evidence/competitor-sources.sha256) | `9280653715091a2ae35d74fcc31d0467bcddd13b96f08ec3af11c4af59e0c2a7` |
 | [Shared fixture](evidence/SharedInputs.json) | `3e37fccc3abca099d12981b72afcead317775744c2ae1486c9f148b0f9b2705d` |
 | [Shared Lean check](evidence/SharedCheck.lean) | `8f9303077b886ee00b9092ef2595c48806735a8f17339a8b5e8be3311912d9a6` |
