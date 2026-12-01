@@ -36,10 +36,18 @@ For unittest's own verbose output, run it as a module instead:
 
 **Current baseline.** TER v0.6.1 defines the objects, axioms, and models used to assess TER specifications. [Canonical paper](../theory/academic.md)
 
+### Research status and reproduction
+
+Use the flagship benchmarks and shared interfaces as baselines for new work. Historical pilots, proposals, and evidence stay at their recorded paths.
+
+Keep the TER repository layout and run Lake from each project directory. Its `lean-toolchain` pins Lean and `lake-manifest.json` pins the exact library revisions. Ignored `.lake/` caches are disposable. For historical results, use the TER commit named in the reproduction recipe. Flagship 1 uses `443fc56`, which contains the v0.6.0 paper required by its checksum manifest. [Flagship 1 reproduction](experiments/ter-flagship-1/README.md#reproduce)
+
+The four Econlib correspondences reuse Daniel Lyng's Econlib at `d7bd947`, whose lockfile pins Mathlib and Optlib. The competitor and historical pilot pin Mathlib separately. These libraries use Apache 2.0. [Econlib source](https://github.com/danlyng/Econlib/tree/d7bd9477476cade1c6695c8891746048ceddc52f) · [Econlib license](https://github.com/danlyng/Econlib/blob/d7bd9477476cade1c6695c8891746048ceddc52f/LICENSE) · [Mathlib license](https://github.com/leanprover-community/mathlib4/blob/8a178386ffc0f5fef0b77738bb5449d50efeea95/LICENSE) · [Optlib license](https://github.com/danlyng/optlib/blob/14bc8b7c3a47f29cc00625c4d3497ac0abd3d1b8/LICENSE.txt)
+
 ### Completed experiments
 
 - **Bank-run identification comparison (completed, synthetic).** TER, Architecture B, and the conventional model agreed on 648 exact histories, equilibrium sets, and forecast laws for the specified game. [Results and reproduction commands](experiments/bank_run_identification/comparison.md)
-- **Lean economics pilot (completed, kernel-verified).** Verified finite choice and joint resource conservation, and established overlap with TER for the one-stage model. [Pilot and proof checks](experiments/lean-econ-pilot/README.md)
+- **Lean economics pilot (completed, historical, kernel-verified).** Verified finite choice and joint resource conservation, and established overlap with TER for the one-stage model. [Pilot and proof checks](experiments/lean-econ-pilot/README.md)
 - **Econlib Cobb–Douglas correspondence (completed, kernel-verified).** Econlib's verified Cobb–Douglas demand theorem maps into TER Model 5.1 with the `DecisionProcess` interface unchanged. Maximizing selection equals unique demand. Correctly perceived prices and wealth guarantee objective affordability. [Correspondence and reproduction](experiments/econlib-cobb-douglas/README.md)
 - **Econlib matching-pennies correspondence (completed, kernel-verified).** Econlib's verified matching-pennies theorems map into TER §§5.1, 5.3 and 5.7 with TER's interfaces unchanged. Belief consistency and optimality against mixed deviations hold exactly at the uniform profile. Stochastic selection is not executed. [Correspondence and reproduction](experiments/econlib-matching-pennies/README.md)
 - **Econlib Edgeworth-box correspondence (completed, kernel-verified).** Econlib's verified Cobb–Douglas exchange equilibrium maps into TER §§5.1, 5.3 and 5.7 with TER's interfaces unchanged. The TER equilibrium conditions coincide with Econlib's Walrasian equilibrium, fixing relative prices and the allocation. Price adjustment and trade execution are not modelled. [Correspondence and reproduction](experiments/econlib-edgeworth/README.md)
