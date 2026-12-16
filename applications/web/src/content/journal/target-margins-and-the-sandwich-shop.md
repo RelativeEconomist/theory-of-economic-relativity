@@ -2,7 +2,7 @@
 title: "How Much Can a Target Margin Tell Us About Price?"
 description: "A sandwich shop weighs a price increase against the chance of losing a regular customer."
 author: "Relative Economist"
-publishedAt: 2026-12-15
+publishedAt: 2026-12-16
 cover:
   src: "./images/target-margins-and-the-sandwich-shop.png"
   alt: "Two customers at the entrance to a sandwich shop with a bicycle parked outside."
