@@ -9,8 +9,6 @@ cover:
 draft: false
 ---
 
-# Why Businesses Absorb Rising Costs: The Price of Keeping a Customer
-
 In December 2026, the Federal Reserve Bank of New York published a [study on how businesses set prices](https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr1217.pdf#page=3).
 
 Nearly every business interviewed had a target profit margin. Yet many reported absorbing rising costs because they expected to lose too many sales if they passed those costs on to customers.
