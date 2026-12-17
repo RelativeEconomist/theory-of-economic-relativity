@@ -1,5 +1,5 @@
 ---
-title: "How Much Can a Target Margin Tell Us About Price?"
+title: "Why Businesses Absorb Rising Costs: The Price of Keeping a Customer"
 description: "A sandwich shop weighs a price increase against the chance of losing a regular customer."
 author: "Relative Economist"
 publishedAt: 2026-12-16
@@ -9,19 +9,19 @@ cover:
 draft: false
 ---
 
+# Why Businesses Absorb Rising Costs: The Price of Keeping a Customer
+
 In December 2026, the Federal Reserve Bank of New York published a [study on how businesses set prices](https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr1217.pdf#page=3).
 
-One finding caught my attention. Many businesses reported absorbing some of their rising costs because they expected to lose sales if they passed the full increase on to their customers.
+Nearly every business interviewed had a target profit margin. Yet many reported absorbing rising costs because they expected to lose too many sales if they passed those costs on to customers.
 
-What goes into this decision?
+Consider what that means for a neighborhood sandwich shop.
 
-Imagine you own a small neighborhood sandwich shop. One of your regular customers is a local business that orders 50 sandwiches every Friday for its employees.
+Every Friday, a local business orders 50 sandwiches from your shop. Last year, you made $100 in profit on that order. Today, you make $60.
 
-You charge \$10 per sandwich, and each one costs you \$8 to make and deliver. That leaves you with a profit of \$2 per sandwich, or a 20% profit margin.
+You're making the same sandwiches, selling them to the same customer, and charging the same price.
 
-Over the past year, the cost of ingredients, labor and delivery has increased. It now costs you \$8.80 to make and deliver the same sandwich. To maintain your 20% margin, you would have to charge \$11.
-
-Would you raise your price if it meant risking that weekly order?
+How much is keeping that customer worth to you?
 
 ## What businesses told researchers
 
