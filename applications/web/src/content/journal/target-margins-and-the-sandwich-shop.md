@@ -15,7 +15,7 @@ Nearly every business interviewed had a target profit margin. Yet many reported 
 
 Consider what that means for a neighborhood sandwich shop.
 
-Every Friday, a local business orders 50 sandwiches from your shop. Last year, you made $100 in profit on that order. Today, you make $60.
+Every Friday, a local business orders 50 sandwiches from your shop. Last year, you made 100 dollars in profit on that order. Today, you make 60 dollars.
 
 You're making the same sandwiches, selling them to the same customer, and charging the same price.
 
