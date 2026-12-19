@@ -34,7 +34,11 @@ One [professional services firm](https://www.newyorkfed.org/medialibrary/media/r
 
 Let's go back to our sandwich shop.
 
-Suppose you decide to keep charging \$10. Your expected profit margin drops from 20% to 12%.
+Last year, you charged \$10 per sandwich, and each one cost you \$8 to make and deliver. That left you with a 20% profit margin.
+
+Today, that same sandwich costs you \$8.80 to make and deliver. To maintain your 20% margin, you would have to charge \$11.
+
+Suppose you decide to keep charging \$10 and accept a 12% margin instead.
 
 Why would you do that?
 
@@ -42,27 +46,23 @@ Perhaps you want to grow your share of the local catering market. You may also b
 
 Both could be true.
 
-In the Theory of Economic Relativity (TER), we distinguish what a business wants to achieve from what it believes will happen. How far ahead it looks also matters.
+It's interesting to see how two business owners could charge exactly the same price for entirely different reasons.
 
-We can see why by changing one detail in our example.
+But would they respond the same way if their circumstances changed?
 
 Suppose your customer tells you they're relocating to another city next month.
 
-If you were counting on future orders, you now have a reason to reconsider your price. If your primary objective is to maintain sales volume this month, you may still be willing to charge \$10.
+If you were counting on larger orders in the future, would you still be willing to accept a lower profit margin today?
+
+And if your goal was simply to maintain sales volume this month, would their decision to relocate make any difference at all?
 
 Your costs haven't changed. Your understanding of the opportunity has.
 
-## What we could study next
+You may now decide to raise your price to \$11, even though it costs you exactly the same to make a sandwich as it did yesterday.
 
-One of the interesting things about this example is that two business owners could charge exactly the same price for entirely different reasons.
+If the prospect of future orders was enough to influence what you charged today, then understanding how businesses set prices also requires understanding what they expect to happen tomorrow.
 
-Through TER, we can represent these different objectives, expectations, time horizons and decision processes within a common framework and study how each influences pricing decisions.
-
-Going back to the professional services firm in the study, we would be interested in the reasons teams gave when requesting an exception, including the requests management turned down.
-
-How often did managers approve lower margins when they expected repeat business? How often did they approve them when they expected none?
-
-Understanding why businesses make these decisions could help us better understand when and under what circumstances they are likely to change their prices.
+Studying what businesses know, how they value opportunities and how they make decisions can help us better understand economic behavior and outcomes.
 
 ## Reference
 
