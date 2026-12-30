@@ -1,6 +1,6 @@
 ---
-title: "Your Cost Went Up. Should You Raise Your Prices?"
-description: "Would you risk losing a regular customer by raising your prices? Let's explore what the New York Fed recently learned about how businesses set their prices."
+title: "Why don't businesses always raise prices when their costs go up?"
+description: "Would you risk losing a regular customer to protect your profit margin? Let's explore recent research from the Federal Reserve Bank of New York."
 author: "Relative Economist"
 publishedAt: 2026-12-16
 cover:
@@ -19,7 +19,7 @@ You can make more on each sandwich and still earn less by the end of the week. T
 
 Now suppose your costs come back down a month later. You can go back to your old price. Will the office go back to ordering from you?
 
-## What the research tells us
+## How do customers respond when businesses raise their prices?
 
 The Fed researchers interviewed people at 33 businesses. They also collected about 1,500 responses across two surveys. In both, most respondents said they considered competitors' prices when setting their own.
 
@@ -27,7 +27,8 @@ In [a separate study](https://doi.org/10.1111/iere.12358), Luigi Paciello, Andre
 
 Their model of customer markets helps explain why a business might absorb a temporary cost increase. A higher price gives regulars a reason to try a competitor. Once they switch, they may stay.
 
-## What we want to test
+
+## How does the prospect of future business influence what you charge today?
 
 One [professional services firm in the Fed study](https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr1217.pdf#page=108) let teams ask management to accept a lower margin on a project to gain market share.
 
