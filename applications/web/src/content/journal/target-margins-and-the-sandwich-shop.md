@@ -1,6 +1,6 @@
 ---
-title: "Why Businesses Absorb Rising Costs: The Price of Keeping a Customer"
-description: "A sandwich shop weighs a price increase against the chance of losing a regular customer."
+title: "Why don't businesses always raise prices when their costs go up?"
+description: "Would you risk losing a regular customer to protect your profit margin? Let's explore recent research from the Federal Reserve Bank of New York."
 author: "Relative Economist"
 publishedAt: 2026-12-16
 cover:
@@ -9,61 +9,39 @@ cover:
 draft: false
 ---
 
-In December 2026, the Federal Reserve Bank of New York published a [study on how businesses set prices](https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr1217.pdf#page=3).
+The Federal Reserve Bank of New York recently published [a study on how businesses set their prices](https://www.newyorkfed.org/research/staff_reports/sr1217). Many of the businesses interviewed said they absorbed some of their rising costs because they were worried about losing customers.
 
-Nearly every business interviewed had a target profit margin. Yet many reported absorbing rising costs because they expected to lose too many sales if they passed those costs on to customers.
+Let's use your neighborhood sandwich shop. How do they decide what to charge?
 
-Consider what that means for a neighborhood sandwich shop.
+Say you own the shop. A nearby office orders lunch from you every Friday. Your ingredients are getting more expensive. If you raise your prices, are you worried they'll start ordering from the shop down the street?
 
-Every Friday, a local business orders 50 sandwiches from your shop. Last year, you made 100 dollars in profit on that order. Today, you make 60 dollars.
+You can make more on each sandwich and still earn less by the end of the week. That's why both profit margins and sales volume matter.
 
-You're making the same sandwiches, selling them to the same customer, and charging the same price.
+Now suppose your costs come back down a month later. You can go back to your old price. Will the office go back to ordering from you?
 
-How much is keeping that customer worth to you?
+## How do customers respond when businesses raise their prices?
 
-## What businesses told researchers
+The Fed researchers interviewed people at 33 businesses. They also collected about 1,500 responses across two surveys. In both, most respondents said they considered competitors' prices when setting their own.
 
-Researchers conducted 33 interviews and two surveys to better understand how businesses make pricing decisions.
+In [a separate study](https://doi.org/10.1111/iere.12358), Luigi Paciello, Andrea Pozzi and Nicholas Trachter looked at shopping records from a large US retailer. When prices rose on items a household regularly bought, that household was more likely to stop shopping there for at least eight weeks.
 
-Nearly all the firms interviewed had a target margin for their business as a whole. Many also had sales volume objectives.
+Their model of customer markets helps explain why a business might absorb a temporary cost increase. A higher price gives regulars a reason to try a competitor. Once they switch, they may stay.
 
 
-One [professional services firm](https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr1217.pdf#page=108) even had a process for making exceptions. Its team could ask management to approve a bid below its usual profitability threshold to gain market share.
+## How does the prospect of future business influence what you charge today?
 
-## Why accept a lower margin?
+One [professional services firm in the Fed study](https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr1217.pdf#page=108) let teams ask management to accept a lower margin on a project to gain market share.
 
-Let's go back to our sandwich shop.
+I think about this in our own software consulting work. We might lower a quote to meet our sales goal for the quarter. We might offer the same price because we expect years of work with that client.
 
-Last year, you charged \$10 per sandwich, and each one cost you \$8 to make and deliver. That left you with a 20% profit margin.
+If the client tells us up front that this is their last project, we can still meet our sales goal. We can no longer count on future work to justify the lower price.
 
-Today, that same sandwich costs you \$8.80 to make and deliver. To maintain your 20% margin, you would have to charge \$11.
+That distinction matters in the Theory of Economic Relativity (TER). The same quote can reflect different goals, expectations and time horizons.
 
-Suppose you decide to keep charging \$10 and accept a 12% margin instead.
+To test this, we would compare the requests management approved with the ones it turned down. For similar projects, did managers accept lower margins more often when teams expected repeat business?
 
-Why would you do that?
+## References
 
-Perhaps you want to grow your share of the local catering market. You may also believe that keeping this customer will lead to larger and more profitable orders over the next few years.
+Dogra, K., et al. (2026). [The Language of Prices: Firms’ Price Setting and Passthrough Behavior in Their Own Words](https://doi.org/10.59576/sr.1217). Federal Reserve Bank of New York, Staff Report No. 1217. See pages 1, 2 and 7 and Table F.3, firm 40.
 
-Both could be true.
-
-It's interesting to see how two business owners could charge exactly the same price for entirely different reasons.
-
-But would they respond the same way if their circumstances changed?
-
-Suppose your customer tells you they're relocating to another city next month.
-
-If you were counting on larger orders in the future, would you still be willing to accept a lower profit margin today?
-
-And if your goal was simply to maintain sales volume this month, would their decision to relocate make any difference at all?
-
-Your costs haven't changed. Your understanding of the opportunity has.
-
-You may now decide to raise your price to \$11, even though it costs you exactly the same to make a sandwich as it did yesterday.
-
-If the prospect of future orders was enough to influence what you charged today, then understanding how businesses set prices also requires understanding what they expect to happen tomorrow.
-
-Studying what businesses know, how they value opportunities and how they make decisions can help us better understand economic behavior and outcomes.
-
-## Reference
-
-Dogra, K., et al. (2026). [The Language of Prices: Firms’ Price Setting and Passthrough Behavior in Their Own Words](https://doi.org/10.59576/sr.1217). Federal Reserve Bank of New York, Staff Report No. 1217, December 2026. See pages 1 and 2 and Table F.3, firm 40.
+Paciello, L., Pozzi, A., & Trachter, N. (2019). [Price Dynamics with Customer Markets](https://doi.org/10.1111/iere.12358). International Economic Review.
